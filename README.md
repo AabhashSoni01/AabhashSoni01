@@ -1,14 +1,25 @@
-# Hi there, I'm Aabhash Soni 👋
+# Hi, I'm Aabhash
 
-🎓 **CSE Student** 
+Final-year CS student building backend and full-stack systems. I like the parts of an app that have to keep working when things go wrong: queues, retries, auth, deployments.
 
-💻 Currently working on **Java** | Learning **Frontend Development**  
-🌱 Eager to dive into **Advanced DSA** & **Full Stack Web Development**  
-🤝 Looking to collaborate on meaningful projects  
-👨‍💻 Passionate about building impactful software and constantly learning new technologies.  
-🔭 Currently expanding my skills in frontend development—excited about combining beautiful UI with powerful backend logic.  
-💡 Interested in Data Structures & Algorithms, Full Stack Web Development, and collaborative open-source projects.  
-💻 **Languages:** Java ,C/C++  
-🎯 **Interests:** Full Stack Development, Advanced DSA, Open Source  
-📫 Reach me on : [LinkedIn]: www.linkedin.com/in/aabhash-soni-02562b30b    
-⚡ Fun fact: I’ve written more code at 3AM than during classes 😴  
+## What I'm working on
+
+**Orchestrix** is a workflow automation engine (NestJS, PostgreSQL, Redis, BullMQ) with scheduled and webhook triggers, branching, retries, and CI/CD on Render. The repo is private while I finish it, and I'm happy to walk through the code. Next up is LLM-powered workflow steps.
+
+## Things I've built
+
+- **Orchestrix**: the workflow engine above (private for now)
+- **[Ucab](https://github.com/AabhashSoni01/Ucab)**: ride-booking app, where I built the React frontend and MongoDB schema
+- **CareSync AI**: medication and appointment manager with an OCR + AI prescription reader (React, Node.js, Supabase)
+
+## Stack
+
+**Languages:** Python, TypeScript, JavaScript, Java, C++, SQL
+**Backend:** Node.js, NestJS, Express, PostgreSQL, MongoDB, Redis
+**Tools:** Docker, GitHub Actions, Git
+
+## Reach me
+
+[LinkedIn](https://www.linkedin.com/in/aabhash-soni-02562b30b) | aabhashsoni2@gmail.com
+
+*Fun fact: I've written more code at 3AM than during classes.*
