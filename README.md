@@ -4,7 +4,7 @@ Final-year CS student building backend and full-stack systems. I like the parts 
 
 ## What I'm working on
 
-**Orchestrix** is a workflow automation engine (NestJS, PostgreSQL, Redis, BullMQ) with scheduled and webhook triggers, branching, retries, and CI/CD on Render. The repo is private while I finish it, and I'm happy to walk through the code. Next up is LLM-powered workflow steps.
+**Orchestrix** is a workflow automation engine (NestJS, PostgreSQL, Redis, BullMQ) with scheduled and webhook triggers, branching, retries, and CI/CD on Render. The repo is private while I finish it, and I'm happy to walk through the code.
 
 ## Things I've built
 
