@@ -6,7 +6,7 @@
 </p>
 
 <p>
-  <a href="YOUR-LINKEDIN-URL"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Aabhash_Soni-30363d?style=flat-square&logo=linkedin&logoColor=white&labelColor=161b22"></a>
+  <a href="https://www.linkedin.com/in/aabhash-soni-02562b30b/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Aabhash_Soni-30363d?style=flat-square&logo=linkedin&logoColor=white&labelColor=161b22"></a>
   <a href="mailto:aabhashsoni2@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-aabhashsoni2@gmail.com-30363d?style=flat-square&logo=gmail&logoColor=white&labelColor=161b22"></a>
 </p>
 
@@ -14,7 +14,7 @@
 
 ### Currently
 
-- **Orchestrix**: a workflow automation engine (NestJS, PostgreSQL, Redis, BullMQ) with scheduled and webhook triggers, branching, retries, and CI/CD on Render. The repo is private while I finish it, and I'm happy to walk through the code.
+- **Orchestrix**: a workflow automation engine (NestJS, PostgreSQL, Redis, BullMQ) with scheduled and webhook triggers, branching, retries, and CI/CD on Render. The repo is private while I finish it.
 - **A11yPatch**: an accessibility auditing pipeline that audits real websites, has an LLM propose fixes, and verifies each one by re-auditing the patched page. In progress.
 
 ---
